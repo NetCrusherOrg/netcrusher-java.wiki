@@ -1,5 +1,7 @@
 Reactor is a unit that contains NIO selector, single selector's thread and scheduler executor.
 
+# Creating
+
 The same single instance of reactor could be shared across multiple crushers. To utilize more CPU you can create separate instances of NioReactor for each crusher.
 
 NioReactor implements java.io.Closeable and must be explicitly closed after usage:
@@ -20,6 +22,8 @@ try (NioReactor reactor = new NioReactor()) {
 }
 ```
 
+# Tick duration
+
 NioReactor can be constructed with "tick" duration parameters that specifies the sleep period of the selector's thread.
 The lower values of tick make throttling more precise, the larger values of tick save CPU usage.
 The default value of tick is 20 milliseconds.
@@ -29,7 +33,9 @@ The default value of tick is 20 milliseconds.
 NioReactor reactor = new NioReactor(5);
 ```
 
-NioReactor's sheduler can be used for scheduling delayed crusher operation.
+# Scheduler
+
+NioReactor's scheduler can be used for scheduling delayed crusher operation.
 
 ```java
 reactor.getScheduler().scheduleFreeze(crusher, 3000, TimeUnit.MILLISECONDS);
