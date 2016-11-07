@@ -1,8 +1,17 @@
 Reactor is a unit that contains NIO selector, single selector's thread and scheduler executor.
 
-# Creating
+# Usage
 
 The same single instance of reactor could be shared across multiple crushers. To utilize more CPU you can create separate instances of NioReactor for each crusher.
+
+```java
+DatagramCrusherBuilder.builder()
+    .withReactor(reactor)
+    // ...
+    .buildAndOpen();
+```
+
+# Closing
 
 NioReactor implements java.io.Closeable and must be explicitly closed after usage:
 ```java

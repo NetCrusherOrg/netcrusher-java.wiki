@@ -28,8 +28,6 @@ TcpCrusherBuilder.builder()
     buildAndOpen();
 ```
 
-Note that throttling of DatagramCrusher could lead to potential packet loss.
-
 Also for DatagramCrusher a packet throttler is available:
 ```java
 DatagramCrusherBuilder.builder()
@@ -42,3 +40,6 @@ DatagramCrusherBuilder.builder()
 ```
 
 Note that DatagramCrusher has a single incoming throttler for all incoming traffic.
+
+Any throttling of DatagramCrusher could lead to potential packet loss as UDP is not reliable protocol.
+
