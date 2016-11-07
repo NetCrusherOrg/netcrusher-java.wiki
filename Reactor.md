@@ -50,4 +50,14 @@ reactor.getScheduler().schedule(() -> {
     }, 3000, TimeUnit.MILLISECONDS);
 ```
 
-Also scheduler executor is used for asynchronous listener calls.
+Also all listener will be called with scheduler executor thread in deferred mode (is on by default).
+
+```java
+TcpCrusherBuilder.builder()
+    // ...
+    .withDeferredListeners(true)
+    .withCreationListener((addr) -> LOGGER.info("Client is created <{}>", addr))
+    .withDeletionListener((addr, byteMeters) -> LOGGER.info("Client is deleted <{}>", addr))
+    // ...
+    buildAndOpen();
+```
