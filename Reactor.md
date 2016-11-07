@@ -50,14 +50,20 @@ reactor.getScheduler().schedule(() -> {
     }, 3000, TimeUnit.MILLISECONDS);
 ```
 
+# Listeners
+
 Also all listener will be called with scheduler executor thread in deferred mode (is on by default).
 
 ```java
 TcpCrusherBuilder.builder()
     // ...
     .withDeferredListeners(true)
-    .withCreationListener((addr) -> LOGGER.info("Client is created <{}>", addr))
-    .withDeletionListener((addr, byteMeters) -> LOGGER.info("Client is deleted <{}>", addr))
+    .withCreationListener((addr) ->
+        LOGGER.info("Client is created <{}>", addr))
+    .withDeletionListener((addr, byteMeters) ->
+        LOGGER.info("Client is deleted <{}>", addr))
     // ...
     buildAndOpen();
 ```
+
+When deferred mode is off all listener calls will be made right within selector thread so there should be no any long blocking operation in listener code.
