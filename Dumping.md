@@ -4,10 +4,13 @@ Currently a special logging filter is implemented. The filter dumps all the data
 
 ```java
 NetCrusher crusher = DatagramCrusherBuilder.builder()
+    // ...
     .withIncomingTransformFilterFactory((addr) ->
         new LoggingFilter(addr, "org.netcrusher.dump.incoming", LoggingFilter.Level.DEBUG))
     .withOutgoingTransformFilterFactory((addr) ->
         new LoggingFilter(addr, "org.netcrusher.dump.outgoing", LoggingFilter.Level.DEBUG))
+    // ...
+    buildAndOpen();
 ```
 
 Produces the following output:
