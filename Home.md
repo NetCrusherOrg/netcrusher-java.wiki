@@ -8,6 +8,7 @@ NetCrusher
 * allows to check the state of connections
 * allows to filter/dump data
 * supports throttling (delay and/or throughput control)
+* high perfomance (no excessive copying for TCP)
 * garbage-less buffering
 * supports IP4/IP6
 
