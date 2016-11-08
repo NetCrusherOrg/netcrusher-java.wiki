@@ -5,6 +5,7 @@ Throttling and delay can be made with special throttle handlers.
 ```java
 TcpCrusherBuilder.builder()
     // ...
+    // 200 ms constant delay with 20 ms random jitter
     .withIncomingThrottlerFactory((addr) -> 
         new DelayThrottler(200, 20, TimeUnit.MILLISECONDS))
     .withOutgoingThrottlerFactory((addr) -> 
