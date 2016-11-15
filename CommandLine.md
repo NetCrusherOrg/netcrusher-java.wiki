@@ -1,7 +1,9 @@
-NetCrusher can be used for manual QA.
+NetCrusher command line tools can be used for manual QA.
 
-These files should uploaded to the target host:
-https://github.com/NetCrusherOrg/netcrusher-java/tree/master/core-run
+# Run with Maven
+
+These files should uploaded to the target host (or just manually created):
+https://github.com/NetCrusherOrg/netcrusher-java/tree/master/core/src/config/assembly/bin-mvn
 
 Usage example:
 ```
@@ -11,5 +13,4 @@ $ ./run-tcp-crusher.sh 127.0.0.1:12345 google.com:80
 # Print `HELP` for the list of the commands
 # enter the command in the next line
 ```
-
 
