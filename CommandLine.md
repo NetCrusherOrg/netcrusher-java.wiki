@@ -5,7 +5,7 @@ NetCrusher command line tools can be used for manual QA.
 Maven mode can be used when all you can is to download Maven artifacts from repository. 
 
 These script files should be recreated on the target host:
-https://github.com/NetCrusherOrg/netcrusher-java/tree/master/core/src/config/assembly/bin-mvn
+https://github.com/NetCrusherOrg/netcrusher-java/tree/master/core/src/config/run-mvn
 
 Usage example:
 ```
