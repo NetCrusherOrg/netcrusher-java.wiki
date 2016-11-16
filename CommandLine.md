@@ -2,7 +2,7 @@ NetCrusher command line tools can be used for manual QA.
 
 # Run with Maven
 
-Maven run mode is useful when all you allowed to is to download artifacts from repository. 
+Maven run mode can be used when all you can is to download Maven artifacts from repository. 
 
 These script files should be recreated on the target host:
 https://github.com/NetCrusherOrg/netcrusher-java/tree/master/core/src/config/assembly/bin-mvn
