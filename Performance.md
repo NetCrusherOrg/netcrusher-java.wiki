@@ -3,7 +3,7 @@
 ## iperf3 without a proxy (loopback interface)
 
 ```
-onnecting to host 127.0.0.1, port 50100
+Connecting to host 127.0.0.1, port 50100
 [  4] local 127.0.0.1 port 32960 connected to 127.0.0.1 port 50100
 [ ID] Interval           Transfer     Bandwidth       Retr  Cwnd
 [  4]   0.00-1.00   sec  4.17 GBytes  35843 Mbits/sec    0   1.69 MBytes       
