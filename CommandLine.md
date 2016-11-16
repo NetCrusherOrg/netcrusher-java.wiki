@@ -2,12 +2,14 @@ NetCrusher command line tools can be used for manual QA.
 
 # Run with Maven
 
-These files should uploaded to the target host (or just manually created):
+Maven run mode is useful when all you allowed to is to download artifacts from repository. 
+
+These script files should be recreated on the target host:
 https://github.com/NetCrusherOrg/netcrusher-java/tree/master/core/src/config/assembly/bin-mvn
 
 Usage example:
 ```
-$ ./run-tcp-crusher.sh 127.0.0.1:12345 google.com:80
+$ ./mvn-tcp-crusher.sh 127.0.0.1:12345 google.com:80
 [22:37:42.171] INFO  TcpCrusher </127.0.0.1:12345>-<google.com/74.125.232.225:80> is open
 # Version: 0.8
 # Print `HELP` for the list of the commands
