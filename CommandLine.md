@@ -2,7 +2,7 @@ NetCrusher command line tools can be used for manual QA.
 
 # Run
 
-Download [redistributable package](http://repo1.maven.org/maven2/com/github/netcrusherorg/netcrusher-core/0.10/netcrusher-core-0.10-dist.tar.gz)
+Download [latest dist.tar.gz](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.github.netcrusherorg%22%20AND%20a%3A%22netcrusher-core%22) and unpack the archive.
 
 Usage:
 ```
